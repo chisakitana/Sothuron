@@ -31,7 +31,7 @@ for n,page in enumerate(pdf,1):
                  ('1．運動発達と能力について','運動発達と能力'),
                  ('2．睡眠について','睡眠'),('3．親との愛着関係について','親との愛着関係'),
                  ('4．言語とコミュニケーションについて','言語とコミュニケーション'),
-                 ('5．情緒と行動に関する補足的な結果','情緒と行動'),
+                 ('5．情緒・行動と自己制御について','情緒・行動と自己制御'),
                  ('Ⅴ．総合考察','総合考察'),('Ⅵ．おわりに','おわりに・文献')]
         matches=[(text.index(key),value) for key,value in markers if key in text]
         if matches:current_label=sorted(matches)[-1][1]
@@ -40,14 +40,14 @@ for n,page in enumerate(pdf,1):
     pix=fitz.Pixmap(str(image))
     links.append(f'<a href="#page-{n}">{n} {label}</a>')
     loading=' loading="lazy"' if n>1 else ''
-    pages.append(f'<article class="page" id="page-{n}"><div class="page-label"><h3><span>{n:02}</span>{label}</h3><button type="button" data-page="{n}">拡大する ↗</button></div><img src="pages/{image.name}" width="{pix.width}" height="{pix.height}"{loading} alt="中間稿 {n}ページ目：{label}"></article>')
+    pages.append(f'<article class="page" id="page-{n}"><div class="page-label"><h3><span>{n:02}</span>{label}</h3><button type="button" data-page="{n}">拡大する</button></div><img src="pages/{image.name}" width="{pix.width}" height="{pix.height}"{loading} alt="中間稿 {n}ページ目：{label}"></article>')
 refs=[]
 source=(ROOT/'REFERENCES.md').read_text()
 entries=list(re.finditer(r'(?m)^(\d+)\. (.+)$',source))
 for i,m in enumerate(entries):
     chunk=source[m.start():entries[i+1].start() if i+1<len(entries) else len(source)]
     section=list(re.finditer(r'(?m)^## (.+)$',source[:m.start()]))[-1][1]
-    kind='公的資料' if section=='公的資料' else '学術文献'
+    kind='公的資料' if '公的資料' in section else '学術文献'
     url=re.search(r'https://[^\s]+',chunk)
     status=re.search(r'- 確認：(.+)',chunk)
     form=re.search(r'- 種別：(.+)',chunk)

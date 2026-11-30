@@ -1,0 +1,4 @@
+group,n,mean_score,sd,scale_min,scale_max,source_doi,source_location
+短い群,16,2.4,0.89,1,5,10.5332/hatsuhatsu.2020.86_66,Results p.70 and Fig.3 p.72
+中間の群,18,2.5,0.79,1,5,10.5332/hatsuhatsu.2020.86_66,Results p.70 and Fig.3 p.72
+長い群,16,1.8,1.00,1,5,10.5332/hatsuhatsu.2020.86_66,Results p.70 and Fig.3 p.72

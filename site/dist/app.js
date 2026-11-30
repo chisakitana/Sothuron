@@ -6,7 +6,7 @@ document.querySelectorAll('[data-page]').forEach(button => button.addEventListen
   previousFocus = button;
   const image = document.getElementById('viewer-image');
   image.src = `pages/thesis-page-${number}.png`;
-  image.alt = `研究準備版 ${number}ページ目の拡大表示`;
+  image.alt = `卒業論文の中間稿 ${number}ページ目の拡大表示`;
   document.getElementById('viewer-label').textContent = `${number} / ${document.querySelectorAll('[data-page]').length} ページ`;
   if (typeof viewer.showModal === 'function') {
     viewer.showModal();
@@ -42,7 +42,7 @@ async function load() {
         const kind = document.createElement('span'); kind.className = 'ref-kind'; kind.textContent = ref.kind;
         const title = document.createElement('h3'); title.textContent = ref.title;
         const status = document.createElement('p'); status.textContent = `確認状況：${ref.status}`;
-        const link = document.createElement('a'); link.href = ref.url; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = '資料の掲載元へ ↗';
+        const link = document.createElement('a'); link.href = ref.url; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = '資料の掲載元へ';
         body.append(kind, title, status, link); article.append(number, body); list.append(article);
       }
     }
