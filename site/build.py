@@ -25,7 +25,6 @@ for n,page in enumerate(pdf,1):
     shutil.copyfile(image,previews/image.name)
     text=re.sub(r'\s+','',page.get_text())
     if n==1:label='はじめに・問題と目的'
-    elif '親との愛着関係については、Shawcroft' in text:label='問題と目的の続き'
     else:
         markers=[('Ⅲ．方法','方法'),('Ⅳ．結果','結果・文献整理表'),
                  ('1．運動発達と能力について','運動発達と能力'),
