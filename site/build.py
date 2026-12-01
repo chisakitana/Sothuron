@@ -12,7 +12,7 @@ SITE=Path(__file__).resolve().parent
 ROOT=SITE.parent
 OUT=SITE/'dist';OUT.mkdir(exist_ok=True)
 assets=OUT/'files';assets.mkdir(exist_ok=True)
-for name in ['thesis.docx','thesis.pdf','REFERENCES.md','WORK_LOG.md','THESIS_REQUIREMENTS.md','LITERATURE_NOTES.md','STYLE_GUIDE.md','RESEARCH_PLAN.md']:
+for name in ['thesis.docx','thesis.pdf','REFERENCES.md','WORK_LOG.md','THESIS_REQUIREMENTS.md','LITERATURE_NOTES.md','STYLE_GUIDE.md','RESEARCH_PLAN.md','ADDED_LITERATURE.md','SEARCH_LOG.md']:
     shutil.copyfile(ROOT/name,assets/name)
 pdf=fitz.open(ROOT/'thesis.pdf')
 page_count=len(pdf)
