@@ -917,3 +917,7 @@
 - 配布ID：appgdep_6b15611722f48191bc8e410b3223bbdc。結果succeeded（2026年12月6日22:20 JST）。URL：https://sothuron-study-hub.jocundwaxwing8.chatgpt.site 。本人限定を維持した。
 - 配布前に24ページ／画像24点／拡大ボタン24点、文献28件、21項目の研究紹介、視力のページラベル、本文文字表示からShawcroftと当該DOIの除外、候補ID10の不採用表示、Word/PDF・画像・メモ10ファイルのバイト一致、全ローカルリンクとJavaScript構文を確認。実機・ブラウザ操作は未確認。
 - サイト同梱ログは配布準備時点の版。この反映結果と以下のGitHub反映確認は次回の更新時に同梱する。
+
+### 今回のGitHub反映確認
+- 成果物コミット：accf4f5c7340c28aca810172f976e739a34fafbd。通常push成功後にfetchし、HEADとorigin/mainの一致を確認。リモートコミット内のthesis.docx・thesis.pdf・ADDED_LITERATURE.md・REFERENCES.md・SEARCH_LOG.mdとローカルのバイト一致を確認した。視力の結果・考察とShawcroft除外を含む24ページWordと同版PDF、全24画像、文献・条件・検索と精読記録・サイト一式を同じコミットへ保存済み。
+- 反映確認後の作業ツリーに未保存変更なし。この確認だけを追記したログを別コミットとして通常pushする。自分自身のSHAはGit履歴を参照。最終結果のサイト同梱ログへの追記は次回更新時に行う。
