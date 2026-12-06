@@ -271,3 +271,266 @@
 - 18．[第57回日本消化器内視鏡学会総会抄録 他研究会](https://www.jstage.jst.go.jp/article/gee1973b/41/Supplement1/41_Supplement1_825/_article/-char/ja)
 - 19．[第39回日本農村医学会総会会員講演第2日 (午前) その1](https://www.jstage.jst.go.jp/article/jjrm1952/41/3/41_3_628/_article/-char/ja)
 - 20．[Proceedings of the 34th Congress of Japan Society for Medical Education](https://www.jstage.jst.go.jp/article/mededjapan1970/33/5/33_5_281/_article/-char/ja)
+
+
+## 2026年12月6日：視力関連の追加探索
+
+一般ウェブ検索・他データベースの新規探索は行わず、J-STAGEのサイト内全体検索に直接アクセスした。発行年・言語フィルタは設定せず、各式の先頭最大20件の題名を確認した。全件や重複除去後の一定数の文献を網羅選別したとはしない。
+
+| 検索語 | 今回確認した件数 | 検索先 |
+| --- | ---: | --- |
+| 幼児 視力 | 20 | [J-STAGE](https://www.jstage.jst.go.jp/result/global/-char/ja?globalSearchKey=%E5%B9%BC%E5%85%90+%E8%A6%96%E5%8A%9B&count=20&from=0) |
+| 幼児 スマートフォン 視力 | 20 | [J-STAGE](https://www.jstage.jst.go.jp/result/global/-char/ja?globalSearchKey=%E5%B9%BC%E5%85%90+%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3+%E8%A6%96%E5%8A%9B&count=20&from=0) |
+| スクリーンタイム 近視 | 20 | [J-STAGE](https://www.jstage.jst.go.jp/result/global/-char/ja?globalSearchKey=%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%A0+%E8%BF%91%E8%A6%96&count=20&from=0) |
+| 幼児 視距離 | 20 | [J-STAGE](https://www.jstage.jst.go.jp/result/global/-char/ja?globalSearchKey=%E5%B9%BC%E5%85%90+%E8%A6%96%E8%B7%9D%E9%9B%A2&count=20&from=0) |
+| 小児 情報端末 眼 | 20 | [J-STAGE](https://www.jstage.jst.go.jp/result/global/-char/ja?globalSearchKey=%E5%B0%8F%E5%85%90+%E6%83%85%E5%A0%B1%E7%AB%AF%E6%9C%AB+%E7%9C%BC&count=20&from=0) |
+| スマートフォン 眼 幼児 | 20 | [J-STAGE](https://www.jstage.jst.go.jp/result/global/-char/ja?globalSearchKey=%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3+%E7%9C%BC+%E5%B9%BC%E5%85%90&count=20&from=0) |
+| スマートフォン 急性内斜視 | 13 | [J-STAGE](https://www.jstage.jst.go.jp/result/global/-char/ja?globalSearchKey=%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3+%E6%80%A5%E6%80%A7%E5%86%85%E6%96%9C%E8%A6%96&count=20&from=0) |
+| 幼稚園 近視 | 20 | [J-STAGE](https://www.jstage.jst.go.jp/result/global/-char/ja?globalSearchKey=%E5%B9%BC%E7%A8%9A%E5%9C%92+%E8%BF%91%E8%A6%96&count=20&from=0) |
+| 幼児 テレビ 視力低下 | 20 | [J-STAGE](https://www.jstage.jst.go.jp/result/global/-char/ja?globalSearchKey=%E5%B9%BC%E5%85%90+%E3%83%86%E3%83%AC%E3%83%93+%E8%A6%96%E5%8A%9B%E4%BD%8E%E4%B8%8B&count=20&from=0) |
+| 幼児 情報機器 | 20 | [J-STAGE](https://www.jstage.jst.go.jp/result/global/-char/ja?globalSearchKey=%E5%B9%BC%E5%85%90+%E6%83%85%E5%A0%B1%E6%A9%9F%E5%99%A8&count=20&from=0) |
+
+新規取得・確認を試みた8候補のうち3件を採用。書誌・要旨だけの資料を本文精読済みとはしていない。選定理由は対象と測定の適合性、本文確認可能性によるもので、有意な結果だけを選んでいない。
+
+| 候補 | 確認段階と今回の判断 |
+| --- | --- |
+| 窪田ら（2007）子供のテレビ視聴距離 | 全文・表1／図2確認。幼児群を区別できる視聴行動の一次資料として採用。眼の状態は未測定。 |
+| 野末・阿部（2025）年長児の近視 | 全文・図1／2確認。就学前の屈折変化の補助資料として採用。画面時間を未測定と明記。 |
+| 原・蒲生（2019）ICT環境と近見反応 | 全本文・引用欄を確認。機序の総説として採用。乳幼児における因果効果の独立検証とはしない。 |
+| 王ら（2023）スマホ動画と視線 | 当該学会要旨を確認。視力良好な大学生4名、15分の比較であり、乳幼児への一般化を避け不採用。同一PDF上の別発表の園児300名と混同しない。 |
+| 岡野ら（2022）視機能異常と読み | PDF取得・要旨確認まで。5～6歳対象だがメディア使用を比較する研究ではなく、今回の追加範囲を絞り不採用。残部は未精読。 |
+| 赤塚ら（2020）兄弟の急性内斜視 | PDF取得・要旨確認まで。発症13～18歳の4症例で対照群もなく、乳幼児の直接の根拠として不採用。 |
+| 島田（1990）縦断的な視力低下 | PDF取得・冒頭要旨まで。6～17歳の学校記録の研究で、乳幼児の新しい端末利用を検討する資料として不採用。 |
+| 鷲見（2023）生活様式変化と発達 | 書誌情報まで。PDFアクセス先から本文PDFを取得できず、本文未確認のため不採用。解説サイトで補っていない。 |
+
+今回3件をID26～28へ登録。合計登録28、結果19文献（一次研究17＋レビュー・総説2）、本文引用23。上記8候補を全登録件数にそのまま加算してはいない。
+
+### 今回検索で確認した題名と掲載先
+
+#### 幼児 視力
+
+- 1．[Dot visual acuity testの検討](https://www.jstage.jst.go.jp/article/jorthoptic1977/15/0/15_0_20/_article/-char/ja)
+- 2．[スクリーニングを目的とした3歳児以下の自覚的視力検査の試みについて](https://www.jstage.jst.go.jp/article/jorthoptic1977/21/0/21_0_95/_article/-char/ja)
+- 3．[正常児と網膜芽細胞腫患児におけるP.L.視力の比較](https://www.jstage.jst.go.jp/article/jorthoptic1977/18/0/18_0_72/_article/-char/ja)
+- 4．[視運動眼振抑制視力とP.L.視力の一致性とその臨床応用について](https://www.jstage.jst.go.jp/article/jorthoptic1977/17/0/17_0_55/_article/-char/ja)
+- 5．[発達遅延のある子供の視力評価](https://www.jstage.jst.go.jp/article/jorthoptic1977/23/0/23_0_171/_article/-char/ja)
+- 6．[京都市における乳幼児健康診査の現状と課題](https://www.jstage.jst.go.jp/article/jorthoptic1977/28/0/28_0_133/_article/-char/ja)
+- 7．[336 動体視力の研究 : 幼児・児童の動体視力の発達](https://www.jstage.jst.go.jp/article/jspeconf/31/0/31_274/_article/-char/ja)
+- 8．[Teller Acuity Cardsの使用経験](https://www.jstage.jst.go.jp/article/jorthoptic1977/18/0/18_0_67/_article/-char/ja)
+- 9．[101U01 幼児の視力について (2) : 桃山学院短期大学附属幼稚園園児の視力検査におけるアンケート調査を中心として](https://www.jstage.jst.go.jp/article/jspeconf/40B/0/40B_765/_article/-char/ja)
+- 10．[縞視力の視標コントラストの違いが視力値に及ぼす影響](https://www.jstage.jst.go.jp/article/jorthoptic/48/0/48_048F107/_article/-char/ja)
+- 11．[乳幼児の視力検査](https://www.jstage.jst.go.jp/article/jorthoptic1977/35/0/35_0_1/_article/-char/ja)
+- 12．[3歳児健診で要精密検査を指摘された受診児の結果について](https://www.jstage.jst.go.jp/article/jorthoptic1977/25/0/25_0_177/_article/-char/ja)
+- 13．[保健婦, 視能訓練士, 眼科医参加による乳幼児集団眼科検診について](https://www.jstage.jst.go.jp/article/jorthoptic1977/18/0/18_0_77/_article/-char/ja)
+- 14．[三歳児健康診査](https://www.jstage.jst.go.jp/article/jorthoptic1977/21/0/21_0_16/_article/-char/ja)
+- 15．[長久手町3歳児健診における視機能スクリーニングについて (第1報)](https://www.jstage.jst.go.jp/article/jorthoptic1977/14/0/14_0_42/_article/-char/ja)
+- 16．[101V01 幼児の視力について (4) : 3歳児の視力検査についての一考察](https://www.jstage.jst.go.jp/article/jspeconf/41B/0/41B_719/_article/-char/ja)
+- 17．[視能訓練士参加による1歳6ヵ月児健診の試み](https://www.jstage.jst.go.jp/article/jorthoptic1977/16/0/16_0_42/_article/-char/ja)
+- 18．[視線計測装置を用いた他覚的視力検査の検討](https://www.jstage.jst.go.jp/article/jorthoptic/52/0/52_217/_article/-char/ja)
+- 19．[小児の眼疾患と視力発達](https://www.jstage.jst.go.jp/article/jorthoptic1977/27/0/27_0_41/_article/-char/ja)
+- 20．[滋賀県での3歳児健康診査における視力検査について](https://www.jstage.jst.go.jp/article/jorthoptic1977/18/0/18_0_88/_article/-char/ja)
+
+#### 幼児 スマートフォン 視力
+
+- 1．[近年の生活様式変化による乳幼児の発達への影響](https://www.jstage.jst.go.jp/article/jsppn/63/1/63_35/_article/-char/ja)
+- 2．[スマートフォンでの動画視聴時の視線解析―視距離による検討―](https://www.jstage.jst.go.jp/article/jsmbe/Annual61/Abstract/Annual61_293_2/_article/-char/ja)
+- 3．[放送研究リポート ： 乳幼児とインターネット動画](https://www.jstage.jst.go.jp/article/bunken/69/2/69_102/_article/-char/ja)
+- 4．[子どもたちはデジタル学習教材でどのように家庭学習をしているのか](https://www.jstage.jst.go.jp/article/bunken/74/6/74_2/_article/-char/ja)
+- 5．[幼児のための読み聞かせぬいぐるみの提案](https://www.jstage.jst.go.jp/article/proceedingsissj/16/0/16_S2-5/_article/-char/ja)
+- 6．[「呼吸器内科医がエタンブトール投与に際して行うべき 眼科的副作用対策」について エタンブトール（EB）による視神経障害に関する見解](https://www.jstage.jst.go.jp/article/shinkeiganka/39/1/39_66/_article/-char/ja)
+- 7．[子どもと保護者はどのような意識でメディアとデジタル教材を選択しているのか](https://www.jstage.jst.go.jp/article/bunken/74/7/74_2/_article/-char/ja)
+- 8．[子どもとメディア](https://www.jstage.jst.go.jp/article/ojjscn/53/6/53_430/_article/-char/ja)
+- 9．[3歳児の養育における統制場面でのスマートフォン使用に関する母親の認識](https://www.jstage.jst.go.jp/article/jjphn/6/3/6_240/_article/-char/ja)
+- 10．[子どもの電子メディア接触に関する保護者の意識](https://www.jstage.jst.go.jp/article/jschn/28/0/28_28_325/_article/-char/ja)
+- 11．[Spot™ Vision Screener の測定値の再現性の検討](https://www.jstage.jst.go.jp/article/jsmbe/Annual61/Abstract/Annual61_293_1/_article/-char/ja)
+- 12．[小・中学校の養護教諭、教諭が実感する 子どもの健康課題の特徴](https://www.jstage.jst.go.jp/article/educationalhealth/28/0/28_39/_article/-char/ja)
+- 13．[乳幼児のテレビ視聴、録画番組・DVD、インターネット動画の利用状況](https://www.jstage.jst.go.jp/article/bunken/76/2/76_2/_article/-char/ja)
+- 14．[デジタルデバイスの汎用で変わった調節応答と眼鏡処方](https://www.jstage.jst.go.jp/article/jpnjvissci/42/4/42_42.69/_article/-char/ja)
+- 15．[耳介血腫が軟骨伝導検出閾に及ぼす影響](https://www.jstage.jst.go.jp/article/jsmbe/Annual61/Abstract/Annual61_292_2/_article/-char/ja)
+- 16．[複合現実を用いた空間内視覚追従課題におけるノイズ前庭電気刺激による手指運動に対する効果](https://www.jstage.jst.go.jp/article/jsmbe/Annual61/Abstract/Annual61_292_1/_article/-char/ja)
+- 17．[筆順の提示方法による眼球運動と視線の関連について](https://www.jstage.jst.go.jp/article/jsneh/14/0/14_1/_article/-char/ja)
+- 18．[調節機能解析装置の臨床応用 調節反応量低下症例に対する対応](https://www.jstage.jst.go.jp/article/jpnjvissci/46/3/46_46.30/_article/-char/ja)
+- 19．[PH068 幼児のiPad利用が親の意識と親子相互作用に与える影響 : 幼児の活用事例と親質問紙の分析から(発達,ポスター発表H)](https://www.jstage.jst.go.jp/article/pamjaep/56/0/56_904/_article/-char/ja)
+- 20．[幼児期から小学校低学年の子どものICTの使用と養育者の意識](https://www.jstage.jst.go.jp/article/pamjaep/66/0/66_228/_article/-char/ja)
+
+#### スクリーンタイム 近視
+
+- 1．[近視は6 歳をすぎた年長児で急増している](https://www.jstage.jst.go.jp/article/jhgmwabun/21/5/21_172/_article/-char/ja)
+- 2．[第3回日本体力医学会北九州地方会](https://www.jstage.jst.go.jp/article/jspfsm/71/5/71_477/_article/-char/ja)
+- 3．[子どもの運動・身体活動の現状と課題および生活変化の影響](https://www.jstage.jst.go.jp/article/jpnjschhealth/67/4/67_215/_article/-char/ja)
+- 4．[1日24時間の過ごし方を再考する](https://www.jstage.jst.go.jp/article/sportslifesurveycy/2023/0/2023_37/_article/-char/ja)
+- 5．[近視と脈絡膜](https://www.jstage.jst.go.jp/article/jpnjvissci/44/4/44_44.76/_article/-char/ja)
+- 6．[健康に留意してICTを活用するための動画教材の開発と学校での利用状況](https://www.jstage.jst.go.jp/article/jaemsstudy/58/0/58_80/_article/-char/ja)
+- 7．[ローマ字未習得児童のためのタイピング支援システム](https://www.jstage.jst.go.jp/article/jssd/73/0/73_642/_article/-char/ja)
+- 8．[日本小児科医会ニュース No.79](https://www.jstage.jst.go.jp/article/ikaihou/69/Supp/69_S1/_article/-char/ja)
+- 9．[養護教諭が行う保健教育のあり方を考える](https://www.jstage.jst.go.jp/article/ochadaifuzokujhs/52/0/52_47/_article/-char/ja)
+- 10．[タブレット端末活用による子どもの学びと健康への 影響の教諭の実感](https://www.jstage.jst.go.jp/article/jahe/32/1/32_18/_article/-char/ja)
+- 11．[産褥期におけるスマートフォン利用実態と眠前の利用が疲労感に与える影響](https://www.jstage.jst.go.jp/article/jjsmn/26/1/26_17/_article/-char/ja)
+- 12．[ウイズコロナの健康教育・ヘルスプロモーションを考えるワークショップ](https://www.jstage.jst.go.jp/article/kenkokyoiku/29/2/29_290209/_article/-char/ja)
+- 13．[見えない貧困，子ども虐待などを背景にした子どもへの支援システム作り——スクリーニングの可能性——](https://www.jstage.jst.go.jp/article/jsise/38/1/38_380108/_article/-char/ja)
+- 14．[第33回日本小児科医会総会フォーラム「今，君が子どもたちに出来ること ―四国・うどん県からの発信―」](https://www.jstage.jst.go.jp/article/ikaihou/64/0/64_2/_article/-char/ja)
+- 15．[第18回日本小児科医会生涯研修セミナーから](https://www.jstage.jst.go.jp/article/ikaihou/65/0/65_6/_article/-char/ja)
+- 16．[第36回日本小児科医会総会フォーラム抄録](https://www.jstage.jst.go.jp/article/ikaihou/70/0/70_2/_article/-char/ja)
+- 17．[博士論文要旨](https://www.jstage.jst.go.jp/article/wjhs/38/1/38_380111/_article/-char/ja)
+- 18．[試行錯誤と創意工夫のある「つくる学び」をつくる](https://www.jstage.jst.go.jp/article/ochadaifuzokujhs/53/0/53_01/_article/-char/ja)
+- 19．[修士論文要旨](https://www.jstage.jst.go.jp/article/wjhs/39/1/39_390111/_article/-char/ja)
+- 20．[抄録，一般演題（口演），一般演題（ショートオーラル），一般演題（ポスター），人名索引，キーワード索引，賛助会員](https://www.jstage.jst.go.jp/article/endocrine/100/1/100_149/_article/-char/ja)
+
+#### 幼児 視距離
+
+- 1．[子供のテレビ視聴距離](https://www.jstage.jst.go.jp/article/itej/61/2/61_2_234/_article/-char/ja)
+- 2．[スマートフォンでの動画視聴時の視線解析―視距離による検討―](https://www.jstage.jst.go.jp/article/jsmbe/Annual61/Abstract/Annual61_293_2/_article/-char/ja)
+- 3．[視対象の大きさに伴う弱視児の視距離の調節(A-III.,VI.第11回大会発表要旨)](https://www.jstage.jst.go.jp/article/psychono/11/1/11_KJ00004413054/_article/-char/ja)
+- 4．[開眼手術後における鏡映像の定位と認知(A-III.,VI.第11回大会発表要旨)](https://www.jstage.jst.go.jp/article/psychono/11/1/11_KJ00004413053/_article/-char/ja)
+- 5．[先天性白内障手術後における遠方視機能と即時視機能の形成(A-III.,VI.第11回大会発表要旨)](https://www.jstage.jst.go.jp/article/psychono/11/1/11_KJ00004413052/_article/-char/ja)
+- 6．[幼児における写真のブレ表現に対する形状復元(A-III.,VI.第11回大会発表要旨)](https://www.jstage.jst.go.jp/article/psychono/11/1/11_KJ00004413051/_article/-char/ja)
+- 7．[Spot™ Vision Screener の測定値の再現性の検討](https://www.jstage.jst.go.jp/article/jsmbe/Annual61/Abstract/Annual61_293_1/_article/-char/ja)
+- 8．[順応水準理論に関する研究IV : 発達心理学への適用(A-III.,VI.第11回大会発表要旨)](https://www.jstage.jst.go.jp/article/psychono/11/1/11_KJ00004413050/_article/-char/ja)
+- 9．[耳介血腫が軟骨伝導検出閾に及ぼす影響](https://www.jstage.jst.go.jp/article/jsmbe/Annual61/Abstract/Annual61_292_2/_article/-char/ja)
+- 10．[複合現実を用いた空間内視覚追従課題におけるノイズ前庭電気刺激による手指運動に対する効果](https://www.jstage.jst.go.jp/article/jsmbe/Annual61/Abstract/Annual61_292_1/_article/-char/ja)
+- 11．[幼児の行動様態からみた保育空間の断面計画に関する考察](https://www.jstage.jst.go.jp/article/aija/83/754/83_2283/_article/-char/ja)
+- 12．[小型移動ロボットに対する幼児の個体距離に関する研究](https://www.jstage.jst.go.jp/article/aija/79/697/79_643/_article/-char/ja)
+- 13．[異同判断課題における弱視者の視覚情報処理特性](https://www.jstage.jst.go.jp/article/tokkyou/27/3/27_KJ00004951199/_article/-char/ja)
+- 14．[妊婦が他の歩行者から不安を感じる状況の定量的分析](https://www.jstage.jst.go.jp/article/aija/77/680/77_2339/_article/-char/ja)
+- 15．[視覚障害教育の最新事情](https://www.jstage.jst.go.jp/article/jjrmc/58/12/58_58.1367/_article/-char/ja)
+- 16．[Gap/Overlap課題を用いたASD児の特異的な視線移動の計測](https://www.jstage.jst.go.jp/article/cogpsy/2024/0/2024_82/_article/-char/ja)
+- 17．[315 周辺視の発達過程(I)(発達16,研究発表)](https://www.jstage.jst.go.jp/article/pamjaep/20/0/20_264/_article/-char/ja)
+- 18．[高齢者の視覚機能](https://www.jstage.jst.go.jp/article/tvtr/15/3/15_KJ00003794019/_article/-char/ja)
+- 19．[ロボットに対する人間の回避距離](https://www.jstage.jst.go.jp/article/aija/71/601/71_KJ00004390525/_article/-char/ja)
+- 20．[3次元映像技術](https://www.jstage.jst.go.jp/article/oubutsu/82/1/82_20/_article/-char/ja)
+
+#### 小児 情報端末 眼
+
+- 1．[MASK-study](https://www.jstage.jst.go.jp/article/arerugi/70/5/70_398/_article/-char/ja)
+- 2．[多発血管炎性肉芽腫症起因の全盲患者に生じた口腔化学熱傷例](https://www.jstage.jst.go.jp/article/jjsdh/38/1/38_36/_article/-char/ja)
+- 3．[長谷部聡先生に聞く](https://www.jstage.jst.go.jp/article/jpnjvissci/36/2/36_31/_article/-char/ja)
+- 4．[肢体不自由児の表現に関する指導の現状と課題](https://www.jstage.jst.go.jp/article/roee/8/0/8_105/_article/-char/ja)
+- 5．[抄録集](https://www.jstage.jst.go.jp/article/jser/74/5/74_375/_article/-char/ja)
+- 6．[教育講演（EL41～EL49）](https://www.jstage.jst.go.jp/article/dermatol/123/13/123_2948/_article/-char/ja)
+- 7．[抄録集](https://www.jstage.jst.go.jp/article/jser/69/5/69_5_293/_article/-char/ja)
+- 8．[第97回日本感染症学会学術講演会後抄録](https://www.jstage.jst.go.jp/article/kansenshogakuzasshi/97/6/97_204/_article/-char/ja)
+- 9．[特集 第39回日本医学教育学会大会予稿集](https://www.jstage.jst.go.jp/article/mededjapan1970/38/Supplement/38_Supplement_1/_article/-char/ja)
+- 10．[第42回日本糖尿病学会年次学術集会 第2日ポスター](https://www.jstage.jst.go.jp/article/tonyobyo1958/42/sppl1/42_sppl1_S201/_article/-char/ja)
+- 11．[一般演題](https://www.jstage.jst.go.jp/article/jibirinsuppl/128/0/128_0_57/_article/-char/ja)
+- 12．[シンポジウム](https://www.jstage.jst.go.jp/article/gee/55/Supplement1/55_893/_article/-char/ja)
+- 13．[第22回大会報告](https://www.jstage.jst.go.jp/article/jvrsj/22/4/22_6/_article/-char/ja)
+- 14．[一般演題](https://www.jstage.jst.go.jp/article/jibirinsuppl/135/0/135_58/_article/-char/ja)
+- 15．[一般演題抄録](https://www.jstage.jst.go.jp/article/jjsam/75/S1/75_95/_article/-char/ja)
+- 16．[55巻4号（2018年）](https://www.jstage.jst.go.jp/article/ans/55/4/55_ans.55.4_231/_article/-char/ja)
+- 17．[ワークショップ](https://www.jstage.jst.go.jp/article/jjsa/84/Supplement/84_S189/_article/-char/ja)
+- 18．[一般演題（ポスター）](https://www.jstage.jst.go.jp/article/clinicalneurol/63/Supplement/63_63_supplement_S237/_article/-char/ja)
+- 19．[ワークショップ](https://www.jstage.jst.go.jp/article/gee/68/Supplement1/68_691/_article/-char/ja)
+- 20．[予稿集](https://www.jstage.jst.go.jp/article/jjgs/45/Supplement1/45_45.Supplement1/_article/-char/ja)
+
+#### スマートフォン 眼 幼児
+
+- 1．[スマートフォンでの動画視聴時の視線解析―視距離による検討―](https://www.jstage.jst.go.jp/article/jsmbe/Annual61/Abstract/Annual61_293_2/_article/-char/ja)
+- 2．[スマートフォンを⽤いた他覚的眼屈折⼒評価法の開発](https://www.jstage.jst.go.jp/article/his/27/4/27_237/_article/-char/ja)
+- 3．[デジタルデバイスの汎用で変わった調節応答と眼鏡処方](https://www.jstage.jst.go.jp/article/jpnjvissci/42/4/42_42.69/_article/-char/ja)
+- 4．[Spot™ Vision Screener の測定値の再現性の検討](https://www.jstage.jst.go.jp/article/jsmbe/Annual61/Abstract/Annual61_293_1/_article/-char/ja)
+- 5．[耳介血腫が軟骨伝導検出閾に及ぼす影響](https://www.jstage.jst.go.jp/article/jsmbe/Annual61/Abstract/Annual61_292_2/_article/-char/ja)
+- 6．[複合現実を用いた空間内視覚追従課題におけるノイズ前庭電気刺激による手指運動に対する効果](https://www.jstage.jst.go.jp/article/jsmbe/Annual61/Abstract/Annual61_292_1/_article/-char/ja)
+- 7．[「呼吸器内科医がエタンブトール投与に際して行うべき 眼科的副作用対策」について エタンブトール（EB）による視神経障害に関する見解](https://www.jstage.jst.go.jp/article/shinkeiganka/39/1/39_66/_article/-char/ja)
+- 8．[AIを活用した子どもの動作発達評価の可能性](https://www.jstage.jst.go.jp/article/jspfsm/69/1/69_66/_article/-char/ja)
+- 9．[保育者養成課程のピアノの初学者における個人練習方法の顕在化](https://www.jstage.jst.go.jp/article/jmsme/7/0/7_2/_article/-char/ja)
+- 10．[就学前児における視機能異常と読み能力との関連](https://www.jstage.jst.go.jp/article/jorthoptic/52/0/52_33/_article/-char/ja)
+- 11．[耳鼻咽喉科におけるビッグデータ，リアルワールドデータ活用の動向](https://www.jstage.jst.go.jp/article/orltokyo/68/4/68_212/_article/-char/ja)
+- 12．[幼児運動学創設に向けての試論](https://www.jstage.jst.go.jp/article/densho/20/0/20_5/_article/-char/ja)
+- 13．[第33回日本小児科医会総会フォーラム「今，君が子どもたちに出来ること ―四国・うどん県からの発信―」](https://www.jstage.jst.go.jp/article/ikaihou/64/0/64_2/_article/-char/ja)
+- 14．[アーレンシンドローム者の視機能に関する検討](https://www.jstage.jst.go.jp/article/jald/30/2/30_126/_article/-char/ja)
+- 15．[視覚障害者の単独移動支援技術とスポーツ活動](https://www.jstage.jst.go.jp/article/jjadss/11/1/11_KJ00008919084/_article/-char/ja)
+- 16．[黄斑ジストロフィによりロービジョンとなった成人男性の語り](https://www.jstage.jst.go.jp/article/jaon/9/0/9_34/_article/-char/ja)
+- 17．[令和4年度地方会開催記録](https://www.jstage.jst.go.jp/article/jspd/61/Regional_Meeting/61_12/_article/-char/ja)
+- 18．[眼球·瞳孔運動に現れる覚醒状態とその神経機構](https://www.jstage.jst.go.jp/article/jnns/21/1/21_20/_article/-char/ja)
+- 19．[第15回日本臨床栄養代謝学会 北海道支部学術集会](https://www.jstage.jst.go.jp/article/ejspen/5/Supplement2/5_1/_article/-char/ja)
+- 20．[令和元年度地方会開催記録](https://www.jstage.jst.go.jp/article/jspd/58/Regional_Meeting/58_12/_article/-char/ja)
+
+#### スマートフォン 急性内斜視
+
+- 1．[2兄弟（4症例）に発症した急性内斜視に関する考察](https://www.jstage.jst.go.jp/article/jorthoptic/49/0/49_49F104/_article/-char/ja)
+- 2．[本・論文紹介](https://www.jstage.jst.go.jp/article/jpnjvissci/40/4/40_40.117/_article/-char/ja)
+- 3．[公立学校における学校保健課題の調査—学校薬剤師が学校保健に参画するための健康課題の抽出—](https://www.jstage.jst.go.jp/article/yakushi/145/8/145_25-00007/_article/-char/ja)
+- 4．[現代社会における近見反応の役割](https://www.jstage.jst.go.jp/article/shinkeiganka/36/4/36_397/_article/-char/ja)
+- 5．[ICT環境における近見反応の適応からみた斜視発症のメカニズム](https://www.jstage.jst.go.jp/article/jorthoptic/48/0/48_048S002/_article/-char/ja)
+- 6．[近視眼で近方視過多による後天共同性内斜視（近視性後天性内斜視）](https://www.jstage.jst.go.jp/article/shinkeiganka/38/3/38_248/_article/-char/ja)
+- 7．[第57回日本神経眼科学会総会](https://www.jstage.jst.go.jp/article/shinkeiganka/37/2/37_215/_article/-char/ja)
+- 8．[第56回日本神経眼科学会総会](https://www.jstage.jst.go.jp/article/shinkeiganka/36/2/36_217/_article/-char/ja)
+- 9．[55巻4号（2018年）](https://www.jstage.jst.go.jp/article/ans/55/4/55_ans.55.4_231/_article/-char/ja)
+- 10．[第33回日本小児科医会総会フォーラム「今，君が子どもたちに出来ること ―四国・うどん県からの発信―」](https://www.jstage.jst.go.jp/article/ikaihou/64/0/64_2/_article/-char/ja)
+- 11．[第18回日本小児科医会生涯研修セミナーから](https://www.jstage.jst.go.jp/article/ikaihou/65/0/65_6/_article/-char/ja)
+- 12．[一般演題](https://www.jstage.jst.go.jp/article/jibirinsuppl/153/0/153_63/_article/-char/ja)
+- 13．[抄録集](https://www.jstage.jst.go.jp/article/jser/77/5/77_367/_article/-char/ja)
+
+#### 幼稚園 近視
+
+- 1．[近視の時代的推移に関する疫学的研究](https://www.jstage.jst.go.jp/article/jjh1946/24/5-6/24_5-6_472/_article/-char/ja)
+- 2．[103R07 幼児の視力について(1) : 桃山学院短期大学付属幼稚園園児の視力検査を中心として(10.保健,一般研究B)](https://www.jstage.jst.go.jp/article/jspeconf/39B/0/39B_746/_article/-char/ja)
+- 3．[学校健康診断と小児の近視](https://www.jstage.jst.go.jp/article/jorthoptic/49/0/49_49S001/_article/-char/ja)
+- 4．[保育園における眼科検診について](https://www.jstage.jst.go.jp/article/iryo1946/45/10/45_10_990/_article/-char/ja)
+- 5．[熊本県御船町の幼稚園・保育園における眼科健診の報告](https://www.jstage.jst.go.jp/article/jorthoptic1977/27/0/27_0_161/_article/-char/ja)
+- 6．[Spot™ Vision Screenerを導入した小児科と眼科の連携](https://www.jstage.jst.go.jp/article/jorthoptic/46/0/46_046F113/_article/-char/ja)
+- 7．[第17回国際近視学会](https://www.jstage.jst.go.jp/article/jpnjvissci/40/4/40_40.118/_article/-char/ja)
+- 8．[論文紹介](https://www.jstage.jst.go.jp/article/jpnjvissci/45/2/45_45.41/_article/-char/ja)
+- 9．[近視疫学研究とその先の研究](https://www.jstage.jst.go.jp/article/cataract/35/1/35_35-015/_article/-char/ja)
+- 10．[公立幼稚園は必要か](https://www.jstage.jst.go.jp/article/jjseso/2009/16/2009_59/_article/-char/ja)
+- 11．[調節麻痺薬使用による自覚症状について](https://www.jstage.jst.go.jp/article/jorthoptic1977/23/0/23_0_158/_article/-char/ja)
+- 12．[幼児の創造的な身体表現を育むための保育者の役割](https://www.jstage.jst.go.jp/article/japew/39/0/39_1/_article/-char/ja)
+- 13．[明治期大阪愛珠幼稚園における保育への幼児出席の把握促進のための方策とその意義](https://www.jstage.jst.go.jp/article/reccej/45/2/45_KJ00004805830/_article/-char/ja)
+- 14．[学校区における近視の変せんと最近の視力測定法](https://www.jstage.jst.go.jp/article/jieij1917/62/9/62_9_478/_article/-char/ja)
+- 15．[大阪市に於ける齲齒發生状況の特殊性とその對策 (一)](https://www.jstage.jst.go.jp/article/seikatsueisei1925/19/5/19_5_17/_article/-char/ja)
+- 16．[101V01 幼児の視力について (4) : 3歳児の視力検査についての一考察](https://www.jstage.jst.go.jp/article/jspeconf/41B/0/41B_719/_article/-char/ja)
+- 17．[幼児生活団の設立経緯](https://www.jstage.jst.go.jp/article/jiyu/1/1/1_54/_article/-char/ja)
+- 18．[三歳児健診での弱視の見逃しについて](https://www.jstage.jst.go.jp/article/jorthoptic1977/36/0/36_0_125/_article/-char/ja)
+- 19．[不可能への挑戦 : 知的冒険による夢の実現(夢)](https://www.jstage.jst.go.jp/article/faruawpsj/30/1/30_KJ00002924101/_article/-char/ja)
+- 20．[屈折異常の最新トピックス](https://www.jstage.jst.go.jp/article/chiikiigaku/36/5/36_18/_article/-char/ja)
+
+#### 幼児 テレビ 視力低下
+
+- 1．[テレビゲームとソーシャルロボットの 利活用に関する幼児教育志望大学生の認識](https://www.jstage.jst.go.jp/article/esae/4/0/4_55/_article/-char/ja)
+- 2．[縦断的にみた視力低下の現状とその要因](https://www.jstage.jst.go.jp/article/jshhe1931/56/5/56_5_229/_article/-char/ja)
+- 3．[乳幼児のテレビ視聴、録画番組・DVD、インターネット動画の利用状況](https://www.jstage.jst.go.jp/article/bunken/76/2/76_2/_article/-char/ja)
+- 4．[子どもの電子メディア接触に関する保護者の意識](https://www.jstage.jst.go.jp/article/jschn/28/0/28_28_325/_article/-char/ja)
+- 5．[ゲームリテラシー教育の教材に関する教職志望大学生の意識の計量テキスト分析](https://www.jstage.jst.go.jp/article/digraj/10/0/10_23/_article/-char/ja)
+- 6．[網膜芽細胞腫をもつ患児へ眼と見え方の理解を促す方法に関する質的記述的研究](https://www.jstage.jst.go.jp/article/jspho/61/1/61_72/_article/-char/ja)
+- 7．[眼科](https://www.jstage.jst.go.jp/article/iryo1946/41/Supplement/41_Supplement_485/_article/-char/ja)
+- 8．[子どもたちはデジタル学習教材でどのように家庭学習をしているのか](https://www.jstage.jst.go.jp/article/bunken/74/6/74_2/_article/-char/ja)
+- 9．[小学生における調節誤差に関する検討一近視進行と読書距離に着目して一](https://www.jstage.jst.go.jp/article/jpnjschhealth/46/6/46_605/_article/-char/ja)
+- 10．[103R07 幼児の視力について(1) : 桃山学院短期大学付属幼稚園園児の視力検査を中心として(10.保健,一般研究B)](https://www.jstage.jst.go.jp/article/jspeconf/39B/0/39B_746/_article/-char/ja)
+- 11．[『幼児のコンピュータゲーム遊びの潜在的教育機能―メディア・リテラシーの形成観点から―』湯地宏樹（著）（2004年 北大路書房）](https://www.jstage.jst.go.jp/article/jasag/15/1/15_66/_article/-char/ja)
+- 12．[幼児のテレビ視聴，録画番組･DVD，インターネット動画の利用状況](https://www.jstage.jst.go.jp/article/bunken/71/12/71_46/_article/-char/ja)
+- 13．[保育園での視力検査―眼科医療機関への受診勧告の検討―](https://www.jstage.jst.go.jp/article/jorthoptic/47/0/47_047F202/_article/-char/ja)
+- 14．[母親が1歳～4歳児に電子メディア機器を使用する時の認識尺度の開発と信頼性・妥当性の検討](https://www.jstage.jst.go.jp/article/jschn/34/0/34_34_128/_article/-char/ja)
+- 15．[興味ある鼻性球後視神経炎の2例,並びに歯性球後視神経炎及び外転神経麻痺の1例](https://www.jstage.jst.go.jp/article/jibiinkoka1947/75/7/75_7_783/_article/-char/ja)
+- 16．[3歳児の養育における統制場面でのスマートフォン使用に関する母親の認識](https://www.jstage.jst.go.jp/article/jjphn/6/3/6_240/_article/-char/ja)
+- 17．[保育所におけるパソコン利用に対する保育士の抱く問題点の検討](https://www.jstage.jst.go.jp/article/jmet/26/2/26_KJ00003905599/_article/-char/ja)
+- 18．[近年の生活様式変化による乳幼児の発達への影響](https://www.jstage.jst.go.jp/article/jsppn/63/1/63_35/_article/-char/ja)
+- 19．[中高生のインターネット依存傾向と視機能，睡眠状況，疲労自覚症状との関連](https://www.jstage.jst.go.jp/article/healtheduchild/3/1/3_5/_article/-char/ja)
+- 20．[「視能矯正を考える」視覚障害](https://www.jstage.jst.go.jp/article/jorthoptic1977/23/0/23_0_46/_article/-char/ja)
+
+#### 幼児 情報機器
+
+- 1．[幼児・児童のポータブル・ナヴィゲーションシステム利用による経路移動の可能性についての検討(1)](https://www.jstage.jst.go.jp/article/shukulib/37/0/37_KJ00006478619/_article/-char/ja)
+- 2．[小学生の情報機器利用状況と機器に表示される図記号の理解について](https://www.jstage.jst.go.jp/article/jjet/28/suppl/28_KJ00003730656/_article/-char/ja)
+- 3．[子どものGUI操作におけるメニュー階層の構造理解に関する研究](https://www.jstage.jst.go.jp/article/jje/51/5/51_358/_article/-char/ja)
+- 4．[幼児・児童のポータブル・ナヴィゲーションシステム利用による経路移動の可能性についての検討(2)](https://www.jstage.jst.go.jp/article/shukulib/39/0/39_KJ00006517459/_article/-char/ja)
+- 5．[幼児のパソコン利用導入期における入力デバイスの操作性についての検討](https://www.jstage.jst.go.jp/article/jjet/29/4/29_KJ00004268326/_article/-char/ja)
+- 6．[幼児教育におけるICT活用に関する研究動向](https://www.jstage.jst.go.jp/article/koshient/42/0/42_1/_article/-char/ja)
+- 7．[保育者のためのコンピュータ教育(I)画像の表現](https://www.jstage.jst.go.jp/article/shukulibfd/2019/13/2019_9/_article/-char/ja)
+- 8．[幼児のテレビ視聴による手続き理解における再現順序の検討](https://www.jstage.jst.go.jp/article/jjet/31/Suppl./31_KJ00004964334/_article/-char/ja)
+- 9．[保育士・幼稚園教諭養成における情報教育の授業設計の試み](https://www.jstage.jst.go.jp/article/koshient/36/0/36_43/_article/-char/ja)
+- 10．[アクティブラーニングとICT を活用した教員養成校の保育内容『環境』指導法の一考察](https://www.jstage.jst.go.jp/article/jjet/50/2/50_49070/_article/-char/ja)
+- 11．[三重県における幼稚園のコンピュータ利用調査 : 幼児教育者のコンピュータマインドと情報教育の課題](https://www.jstage.jst.go.jp/article/jmet/24/suppl/24_KJ00003905476/_article/-char/ja)
+- 12．[幼児を対象とした音楽・造形と情報通信技術（ICT）を横断する保育内容・方法の可能性](https://www.jstage.jst.go.jp/article/swjcb/54/0/54_137/_article/-char/ja)
+- 13．[教職専門教育科目「教育の方法及び技術」の授業科目の内容の設定(その2)](https://www.jstage.jst.go.jp/article/taikaip/48/0/48_KJ00001922902/_article/-char/ja)
+- 14．[グループ活動を取り入れた教員養成](https://www.jstage.jst.go.jp/article/pamjaep/61/0/61_118/_article/-char/ja)
+- 15．[保育者養成における情報活用指導能力育成のためのカリキュラム開発](https://www.jstage.jst.go.jp/article/jsetstudy/2021/4/2021_JSET2021-4-A4/_article/-char/ja)
+- 16．[保育内容「領域」に求められる授業内容の検討](https://www.jstage.jst.go.jp/article/tokusimabunriu/106/0/106_39/_article/-char/ja)
+- 17．[幼児・小・中・高・大学生各時期の食習慣・食行動と関連要因の特徴](https://www.jstage.jst.go.jp/article/jjphn/13/2/13_75/_article/-char/ja)
+- 18．[弱視児に対する視覚補助具の使い分けに関する指導実践](https://www.jstage.jst.go.jp/article/adsj/45/1/45_285/_article/-char/ja)
+- 19．[保育者養成校における科目「情報機器の操作」に関する考察](https://www.jstage.jst.go.jp/article/jjde/2025/0/2025_2/_article/-char/ja)
+- 20．[テレビゲームとソーシャルロボットの 利活用に関する幼児教育志望大学生の認識](https://www.jstage.jst.go.jp/article/esae/4/0/4_55/_article/-char/ja)
+
+
+### 同日作業中の採用変更
+
+ユーザーの追加指示により、既存のShawcroftを不採用に変更した。視力関連の新規3件は維持。最終の結果は18文献（一次研究16＋レビュー・総説2）、本文引用22、登録候補28。直前の19／23はこの除外前の途中件数である。検索結果に基づく除外ではなく、ユーザーによる使用不可の連絡による変更と区別する。

@@ -31,6 +31,7 @@ for n,page in enumerate(pdf,1):
                  ('2．睡眠について','睡眠'),('3．親との愛着関係について','親との愛着関係'),
                  ('4．言語とコミュニケーションについて','言語とコミュニケーション'),
                  ('5．情緒・行動と自己制御について','情緒・行動と自己制御'),
+                 ('6．視力・目の健康について','視力・目の健康'),
                  ('Ⅴ．総合考察','総合考察'),('Ⅵ．おわりに','おわりに・文献')]
         matches=[(text.index(key),value) for key,value in markers if key in text]
         if matches:current_label=sorted(matches)[-1][1]
